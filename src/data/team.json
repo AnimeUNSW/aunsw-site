@@ -104,6 +104,32 @@
     "id": "annabelle-externals-subcom"
   },
   {
+    "name": "Laurenc",
+    "role": "Vice President",
+    "membership": "top5",
+    "portfolio": "Top 5",
+    "displayOrder": 1,
+    "pronouns": "He/Him",
+    "portraitImage": "/team/portraits/laurence.webp",
+    "portraitAlt": "Laurenc standing in front of a life-size Gundam statue",
+    "degree": [
+      "3rd Year Commerce (Finance)/Computer Science (AI)"
+    ],
+    "funFacts": [
+      "Went to Japan in 2024!",
+      "Fav Gacha: Uma, ToF, HSR",
+      "Knows how to tune Kasane Teto (maybe Hatsune Miku too) for songs!"
+    ],
+    "favoriteAnime": [
+      "Umamusume: Pretty Derby",
+      "Love Live!",
+      "Girls und Panzer",
+      "Shikanoko Nokonoko Koshitantan"
+    ],
+    "discordHandle": "Laurenc",
+    "id": "laurenc-media-director"
+  },
+  {
     "name": "Polmao",
     "role": "Secretary",
     "membership": "top5",
@@ -653,32 +679,6 @@
     ],
     "discordHandle": "Chosoyuki's no1 defender (Rina)",
     "id": "rina-events-subcom"
-  },
-  {
-    "name": "Laurenc",
-    "role": "Media Director",
-    "membership": "director",
-    "portfolio": "Marketing",
-    "displayOrder": 14,
-    "pronouns": "He/Him",
-    "portraitImage": "/team/portraits/laurence.webp",
-    "portraitAlt": "Laurenc standing in front of a life-size Gundam statue",
-    "degree": [
-      "3rd Year Commerce (Finance)/Computer Science (AI)"
-    ],
-    "funFacts": [
-      "Went to Japan in 2024!",
-      "Fav Gacha: Uma, ToF, HSR",
-      "Knows how to tune Kasane Teto (maybe Hatsune Miku too) for songs!"
-    ],
-    "favoriteAnime": [
-      "Umamusume: Pretty Derby",
-      "Love Live!",
-      "Girls und Panzer",
-      "Shikanoko Nokonoko Koshitantan"
-    ],
-    "discordHandle": "Laurenc",
-    "id": "laurenc-media-director"
   },
   {
     "name": "Ling (aka Carol)",
