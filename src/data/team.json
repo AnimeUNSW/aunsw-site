@@ -374,5 +374,27 @@
     ],
     "discordHandle": "Flexiiax",
     "id": "felix-marketing-subcom"
+  },
+  {
+    "name": "test",
+    "role": "a",
+    "membership": "other",
+    "portfolio": "a",
+    "displayOrder": 16,
+    "portraitImage": "/team/portraits/test-54cafcef8c94.jpg",
+    "portraitAlt": "a",
+    "degree": [
+      "a"
+    ],
+    "funFacts": [
+      "a"
+    ],
+    "favoriteAnime": [
+      "a"
+    ],
+    "extras": [
+      "a"
+    ],
+    "id": "team-5ef0bed0692f43a48d73229082e493ff"
   }
 ]
