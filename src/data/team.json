@@ -160,6 +160,29 @@
     "id": "yiming-treasurer"
   },
   {
+    "name": "Ewen Ji",
+    "role": "Secretary",
+    "membership": "top5",
+    "portfolio": "Top 5",
+    "displayOrder": 3,
+    "pronouns": "He/Him",
+    "portraitImage": "/team/portraits/ewen.webp",
+    "portraitAlt": "Ewen with a snowman outdoors",
+    "degree": [
+      "3rd Year Advanced Science/Engineering"
+    ],
+    "funFacts": [
+      "Fan of all things public transport related",
+      "Tangara = PEAKgara"
+    ],
+    "favoriteAnime": [
+      "Oshi no ko",
+      "Horimiya"
+    ],
+    "discordHandle": "YouWinGG",
+    "id": "ewen-events-director"
+  },
+  {
     "name": "Janice",
     "role": "Externals Subcom",
     "membership": "other",
@@ -481,29 +504,6 @@
     ],
     "discordHandle": "miya",
     "id": "gigi-creatives-subcom"
-  },
-  {
-    "name": "Ewen",
-    "role": "Events Director",
-    "membership": "director",
-    "portfolio": "Events",
-    "displayOrder": 10,
-    "pronouns": "He/Him",
-    "portraitImage": "/team/portraits/ewen.webp",
-    "portraitAlt": "Ewen with a snowman outdoors",
-    "degree": [
-      "3rd Year Advanced Science/Engineering"
-    ],
-    "funFacts": [
-      "Fan of all things public transport related",
-      "Tangara = PEAKgara"
-    ],
-    "favoriteAnime": [
-      "Oshi no ko",
-      "Horimiya"
-    ],
-    "discordHandle": "YouWinGG",
-    "id": "ewen-events-director"
   },
   {
     "name": "Chimo",
