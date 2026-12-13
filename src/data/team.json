@@ -376,31 +376,6 @@
     "id": "felix-marketing-subcom"
   },
   {
-    "name": "Anne",
-    "role": "Marketing Subcom",
-    "membership": "other",
-    "portfolio": "Marketing",
-    "displayOrder": 21,
-    "pronouns": "She/Her",
-    "portraitImage": "/team/portraits/Anne.jpg",
-    "portraitAlt": "Anne sitting by a bookshelf looking back towards the camera",
-    "degree": [
-      "Electrical Engineering"
-    ],
-    "funFacts": [
-      "I hate fruit",
-      "I'm a sucker for romance"
-    ],
-    "favoriteAnime": [
-      "Apothecary Diaries",
-      "JoJo Bizarre",
-      "Your Name",
-      "Frieren"
-    ],
-    "discordHandle": "dirtandme",
-    "id": "anne-marketing-subcom"
-  },
-  {
     "name": "Ivy",
     "role": "Media Subcom",
     "membership": "other",
