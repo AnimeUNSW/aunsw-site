@@ -212,34 +212,6 @@
     "id": "kathy-marketing-subcom"
   },
   {
-    "name": "Chimo",
-    "role": "Creatives Subcom",
-    "membership": "other",
-    "portfolio": "Creatives",
-    "displayOrder": 10,
-    "pronouns": "They/Them",
-    "portraitImage": "/team/portraits/chimo.png",
-    "portraitAlt": "A digital artwork of Chimo",
-    "degree": [
-      "Media Arts / Education (secondary)"
-    ],
-    "funFacts": [
-      "I like fish (pets, not food)",
-      "I love murder mysteries and romance stories (will recount a whole mystery story for the whole day if permitted)"
-    ],
-    "favoriteAnime": [
-      "Gachiakuta",
-      "Kaijuu no 8",
-      "Kamonohashi Ron",
-      "Windbreaker",
-      "Legend of Hei",
-      "Tamon\u2019s B Side",
-      "Sasaki to Miyano"
-    ],
-    "discordHandle": "Chimo",
-    "id": "chimo-creatives-subcom"
-  },
-  {
     "name": "Brian",
     "role": "IT Executive",
     "membership": "executive",
