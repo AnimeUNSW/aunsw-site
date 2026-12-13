@@ -709,6 +709,34 @@
     "id": "rina-events-subcom"
   },
   {
+    "name": "Aria",
+    "role": "Events Director",
+    "membership": "director",
+    "portfolio": "Events",
+    "displayOrder": 13,
+    "pronouns": "She/Her",
+    "portraitImage": "/team/portraits/aria.jpg",
+    "portraitAlt": "Aria taking a selfie",
+    "degree": [
+      "1st Year Business"
+    ],
+    "funFacts": [
+      "Love to crochet",
+      "Obsessed w Nanami\ud83d\udc97",
+      "Played the whole Danganronpa franchise 3x",
+      "Love meeting new people",
+      "Huge fan of The Weeknd, Chase Atlantic, and Tame Impala"
+    ],
+    "favoriteAnime": [
+      "Hunter x Hunter",
+      "Jujutsu Kaisen",
+      "Sailor Moon Crystal",
+      "Tokyo Revengers"
+    ],
+    "discordHandle": "_Kira",
+    "id": "aria-events-subcom"
+  },
+  {
     "name": "Kevin",
     "role": "International Student Engagement Director",
     "membership": "director",
@@ -756,34 +784,6 @@
     ],
     "discordHandle": "Ethan",
     "id": "ethan-khisa-sponsorships-director"
-  },
-  {
-    "name": "Aria",
-    "role": "Events Subcom",
-    "membership": "other",
-    "portfolio": "Events",
-    "displayOrder": 16,
-    "pronouns": "She/Her",
-    "portraitImage": "/team/portraits/aria.jpg",
-    "portraitAlt": "Aria taking a selfie",
-    "degree": [
-      "1st Year Business"
-    ],
-    "funFacts": [
-      "Love to crochet",
-      "Obsessed w Nanami\ud83d\udc97",
-      "Played the whole Danganronpa franchise 3x",
-      "Love meeting new people",
-      "Huge fan of The Weeknd, Chase Atlantic, and Tame Impala"
-    ],
-    "favoriteAnime": [
-      "Hunter x Hunter",
-      "Jujutsu Kaisen",
-      "Sailor Moon Crystal",
-      "Tokyo Revengers"
-    ],
-    "discordHandle": "_Kira",
-    "id": "aria-events-subcom"
   },
   {
     "name": "Oliver",
