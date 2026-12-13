@@ -374,29 +374,5 @@
     ],
     "discordHandle": "Flexiiax",
     "id": "felix-marketing-subcom"
-  },
-  {
-    "name": "Vlad",
-    "role": "IT Subcom",
-    "membership": "other",
-    "portfolio": "IT",
-    "displayOrder": 27,
-    "pronouns": "He/Him",
-    "portraitImage": "/team/portraits/vlad.png",
-    "portraitAlt": "Brian taking a selfie",
-    "degree": [
-      "Computer science"
-    ],
-    "funFacts": [
-      "I love cooking",
-      "My favourite thing to cook is dry soup",
-      "I'm usually hungry",
-      "Aspiring botanist"
-    ],
-    "favoriteAnime": [
-      "Delicious dungeon"
-    ],
-    "discordHandle": "Vladyslav",
-    "id": "vlad-it-subcom"
   }
 ]
