@@ -1,31 +1,5 @@
 [
   {
-    "name": "Rianne",
-    "role": "Externals Subcom",
-    "membership": "other",
-    "portfolio": "Externals",
-    "displayOrder": 0,
-    "pronouns": "She/They",
-    "portraitImage": "/team/portraits/rianne.png",
-    "portraitAlt": "Rianne making a heart with their hands",
-    "degree": [
-      "Computer Science"
-    ],
-    "funFacts": [
-      "i *might* be obsessed with pjsk idk if you can tell",
-      "i like cosplay! and fashion please give me some recs for pieces!!!!",
-      "i spend most of my time on my hyperfixations or with my loved ones <3",
-      "something something i like rust and blahaj :P"
-    ],
-    "favoriteAnime": [
-      "Sound! Euphonium + Sound! Euphonium 2 + Liz and the Blue Bird",
-      "Serial Experiments Lain",
-      "Project Sekai (the movie came out it counts!!!!)"
-    ],
-    "discordHandle": "raoli",
-    "id": "rianne-externals-subcom"
-  },
-  {
     "name": "Annie",
     "role": "President",
     "membership": "top5",
