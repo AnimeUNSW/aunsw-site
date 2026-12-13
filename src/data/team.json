@@ -439,29 +439,6 @@
     "id": "annabelle-externals-subcom"
   },
   {
-    "name": "Nam",
-    "role": "Events Director",
-    "membership": "director",
-    "portfolio": "Events",
-    "displayOrder": 11,
-    "pronouns": "He/Him",
-    "portraitImage": "/team/portraits/ho-nam.webp",
-    "portraitAlt": "Ho Nam holding food at a cafe",
-    "degree": [
-      "3rd Year Information Systems"
-    ],
-    "funFacts": [
-      "i still play genshin",
-      "dnd nerd",
-      "power metal rahhh"
-    ],
-    "favoriteAnime": [
-      "VIVY"
-    ],
-    "discordHandle": "Mixed",
-    "id": "ho-nam-events-director"
-  },
-  {
     "name": "Tea",
     "role": "Creatives Subcom",
     "membership": "other",
