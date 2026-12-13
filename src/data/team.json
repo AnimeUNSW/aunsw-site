@@ -26,6 +26,31 @@
     "id": "rianne-externals-subcom"
   },
   {
+    "name": "Annie",
+    "role": "President",
+    "membership": "top5",
+    "portfolio": "Top 5",
+    "displayOrder": 0,
+    "pronouns": "She/Her",
+    "portraitImage": "/team/portraits/annie-yang.webp",
+    "portraitAlt": "Annie Yang standing near a fountain",
+    "degree": [
+      "2nd Year Bachelor of Criminology & Criminal Justice / Psychology Hons"
+    ],
+    "funFacts": [
+      "Mitochondria is the powerhouse of the cell",
+      "Dolphins \ud83d\ude31\ud83d\ude31\ud83d\ude31\ud83d\ude31"
+    ],
+    "favoriteAnime": [
+      "Death Note!!!",
+      "Moriarty the Patriot",
+      "Code Geass",
+      "Those trashy power fantasies everyone hates"
+    ],
+    "discordHandle": "Rexxi",
+    "id": "annie-yang-external-relations"
+  },
+  {
     "name": "Felix",
     "role": "Vice President",
     "membership": "top5",
@@ -77,31 +102,6 @@
     ],
     "discordHandle": "chuuyas left booty cheek",
     "id": "annabelle-externals-subcom"
-  },
-  {
-    "name": "Annie",
-    "role": "President",
-    "membership": "top5",
-    "portfolio": "Top 5",
-    "displayOrder": 1,
-    "pronouns": "She/Her",
-    "portraitImage": "/team/portraits/annie-yang.webp",
-    "portraitAlt": "Annie Yang standing near a fountain",
-    "degree": [
-      "2nd Year Bachelor of Criminology & Criminal Justice / Psychology Hons"
-    ],
-    "funFacts": [
-      "Mitochondria is the powerhouse of the cell",
-      "Dolphins \ud83d\ude31\ud83d\ude31\ud83d\ude31\ud83d\ude31"
-    ],
-    "favoriteAnime": [
-      "Death Note!!!",
-      "Moriarty the Patriot",
-      "Code Geass",
-      "Those trashy power fantasies everyone hates"
-    ],
-    "discordHandle": "Rexxi",
-    "id": "annie-yang-external-relations"
   },
   {
     "name": "Polmao",
