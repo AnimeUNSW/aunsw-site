@@ -569,27 +569,6 @@
     "id": "felix-marketing-subcom"
   },
   {
-    "name": "Oliver",
-    "role": "Technical Executive",
-    "membership": "executive",
-    "portfolio": "IT",
-    "displayOrder": 17,
-    "pronouns": "He/Him",
-    "portraitImage": "/team/portraits/oliver.webp",
-    "portraitAlt": "Oliver standing in a neon-lit mini golf venue",
-    "degree": [
-      "3rd Year Physics/Computer Science"
-    ],
-    "funFacts": [
-      "I like D&D & F1 & I'm known to give many good riddles & quests"
-    ],
-    "favoriteAnime": [
-      "MASHLE: M&M"
-    ],
-    "discordHandle": "Oliver",
-    "id": "oliver-technical-executive"
-  },
-  {
     "name": "Jason.Y",
     "role": "Events Subcom",
     "membership": "other",
