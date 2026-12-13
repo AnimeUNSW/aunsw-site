@@ -51,34 +51,6 @@
     "id": "annie-yang-external-relations"
   },
   {
-    "name": "Annabelle",
-    "role": "Externals Subcom",
-    "membership": "other",
-    "portfolio": "Externals",
-    "displayOrder": 1,
-    "pronouns": "She/Her",
-    "portraitImage": "/team/portraits/annabelle.png",
-    "portraitAlt": "A mirror selfie of Annabelle",
-    "degree": [
-      "bachelor of science / majoring in ecology and conservation"
-    ],
-    "funFacts": [
-      "I FRIGGIN LOVE ORANGE CATS.",
-      "AND GOJO.",
-      "i have a million gfs SHOUT OUT TO MY BAES OUT THERE!! \ud83d\ude1c",
-      "ayesha erotica runs through my pink and glittery veins",
-      "I WANNA DYE MY HAIR NEOPOLITAN SOO BADUH \ud83d\udc94\ud83d\udc94but it needs a DESPERATE dye break.. SOB"
-    ],
-    "favoriteAnime": [
-      "JJK\ud83d\ude3b\ud83d\ude3b\ud83d\ude3b",
-      "summer hikaru died",
-      "COSMIC PRINCESS KAGUYA WHOS W ME?!?",
-      "HEAVEN OFFICIALS BLESSING AUUGH"
-    ],
-    "discordHandle": "chuuyas left booty cheek",
-    "id": "annabelle-externals-subcom"
-  },
-  {
     "name": "Laurenc",
     "role": "Vice President",
     "membership": "top5",
@@ -560,6 +532,34 @@
     ],
     "discordHandle": "Bigmac",
     "id": "brian-it-subcom"
+  },
+  {
+    "name": "Annabelle",
+    "role": "Creatives Director",
+    "membership": "director",
+    "portfolio": "Creatives",
+    "displayOrder": 11,
+    "pronouns": "She/Her",
+    "portraitImage": "/team/portraits/annabelle.png",
+    "portraitAlt": "A mirror selfie of Annabelle",
+    "degree": [
+      "bachelor of science / majoring in ecology and conservation"
+    ],
+    "funFacts": [
+      "I FRIGGIN LOVE ORANGE CATS.",
+      "AND GOJO.",
+      "i have a million gfs SHOUT OUT TO MY BAES OUT THERE!! \ud83d\ude1c",
+      "ayesha erotica runs through my pink and glittery veins",
+      "I WANNA DYE MY HAIR NEOPOLITAN SOO BADUH \ud83d\udc94\ud83d\udc94but it needs a DESPERATE dye break.. SOB"
+    ],
+    "favoriteAnime": [
+      "JJK\ud83d\ude3b\ud83d\ude3b\ud83d\ude3b",
+      "summer hikaru died",
+      "COSMIC PRINCESS KAGUYA WHOS W ME?!?",
+      "HEAVEN OFFICIALS BLESSING AUUGH"
+    ],
+    "discordHandle": "chuuyas left booty cheek",
+    "id": "annabelle-externals-subcom"
   },
   {
     "name": "Nam",
