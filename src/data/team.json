@@ -569,32 +569,6 @@
     "id": "felix-marketing-subcom"
   },
   {
-    "name": "Ethan",
-    "role": "Sponsorships Director",
-    "membership": "director",
-    "portfolio": "Externals",
-    "displayOrder": 16,
-    "pronouns": "He/Him",
-    "portraitImage": "/team/portraits/ethan-khisa.webp",
-    "portraitAlt": "Ethan Khisa in front of the Statue of Liberty",
-    "degree": [
-      "3rd Year Robotics and Mechatronics"
-    ],
-    "funFacts": [
-      "I like eat",
-      "i like cat, attacks me tho",
-      "reading manga > watcing anime"
-    ],
-    "favoriteAnime": [
-      "A silent voice",
-      "My girl",
-      "Haikyu!!",
-      "Lookisim(i got influenced)"
-    ],
-    "discordHandle": "Ethan",
-    "id": "ethan-khisa-sponsorships-director"
-  },
-  {
     "name": "Oliver",
     "role": "Technical Executive",
     "membership": "executive",
