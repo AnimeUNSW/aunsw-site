@@ -1,31 +1,5 @@
 [
   {
-    "name": "Aurelia",
-    "role": "President",
-    "membership": "top5",
-    "portfolio": "Top 5",
-    "displayOrder": 0,
-    "pronouns": "She/Her",
-    "portraitImage": "/team/portraits/aurelia.png",
-    "portraitAlt": "Aurelia (Zixi) Han smiling",
-    "degree": [
-      "3rd Yr Bachelors of Commerce/Advanced Science"
-    ],
-    "funFacts": [
-      "maimai is very cool",
-      "sashimi is very cool",
-      "chuuya is very cool",
-      "keisuke ueda is very cool",
-      "i might be insane"
-    ],
-    "favoriteAnime": [
-      "Bungo Stray Dogs",
-      "Mo Dao Zu Shi"
-    ],
-    "discordHandle": "Dobby",
-    "id": "aurelia-zixi-han-president"
-  },
-  {
     "name": "Rianne",
     "role": "Externals Subcom",
     "membership": "other",
