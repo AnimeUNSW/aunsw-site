@@ -532,6 +532,36 @@
     "id": "chimo-creatives-subcom"
   },
   {
+    "name": "Brian",
+    "role": "IT Executive",
+    "membership": "executive",
+    "portfolio": "IT",
+    "displayOrder": 10,
+    "pronouns": "He/Him",
+    "portraitImage": "/team/portraits/brian.jpg",
+    "portraitAlt": "Brian taking a selfie",
+    "degree": [
+      "2nd year Cyber Security"
+    ],
+    "funFacts": [
+      "i like tanks, ships, planes",
+      "can't drive",
+      "figure collector",
+      "amateur model kit builder",
+      "can fish"
+    ],
+    "favoriteAnime": [
+      "Girls Und Panzer",
+      "86",
+      "Secrets of the silent witch",
+      "Fate",
+      "Tensura",
+      "lycoris recoil"
+    ],
+    "discordHandle": "Bigmac",
+    "id": "brian-it-subcom"
+  },
+  {
     "name": "Nam",
     "role": "Events Director",
     "membership": "director",
@@ -1004,36 +1034,6 @@
     ],
     "discordHandle": "Nephrite",
     "id": "jade-it-subcom"
-  },
-  {
-    "name": "Brian",
-    "role": "IT Subcom",
-    "membership": "other",
-    "portfolio": "IT",
-    "displayOrder": 26,
-    "pronouns": "He/Him",
-    "portraitImage": "/team/portraits/brian.jpg",
-    "portraitAlt": "Brian taking a selfie",
-    "degree": [
-      "2nd year Cyber Security"
-    ],
-    "funFacts": [
-      "i like tanks, ships, planes",
-      "can't drive",
-      "figure collector",
-      "amateur model kit builder",
-      "can fish"
-    ],
-    "favoriteAnime": [
-      "Girls Und Panzer",
-      "86",
-      "Secrets of the silent witch",
-      "Fate",
-      "Tensura",
-      "lycoris recoil"
-    ],
-    "discordHandle": "Bigmac",
-    "id": "brian-it-subcom"
   },
   {
     "name": "Vlad",
