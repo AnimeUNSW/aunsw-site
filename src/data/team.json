@@ -323,28 +323,6 @@
     "id": "gigi-creatives-subcom"
   },
   {
-    "name": "David",
-    "role": "Events Executive",
-    "membership": "executive",
-    "portfolio": "Events",
-    "displayOrder": 9,
-    "pronouns": "He/Him",
-    "portraitImage": "/team/portraits/david.webp",
-    "portraitAlt": "David taking a selfie indoors with a cat photo on a monitor",
-    "degree": [
-      "3rd Year Computer Science/Economics"
-    ],
-    "funFacts": [
-      "my cat can do hand tricks \ud83d\ude31",
-      "i love glazing niche side characters \ud83d\ude2d"
-    ],
-    "favoriteAnime": [
-      "LOOKISM (goated manhwa)"
-    ],
-    "discordHandle": "VIN JIN #1",
-    "id": "david-events-executive"
-  },
-  {
     "name": "Kathy",
     "role": "Marketing Executive",
     "membership": "executive",
