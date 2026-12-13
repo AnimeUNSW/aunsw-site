@@ -128,6 +128,29 @@
     "id": "ewen-events-director"
   },
   {
+    "name": "Ling (aka Carol)",
+    "role": "External Relations",
+    "membership": "top5",
+    "portfolio": "Externals",
+    "displayOrder": 3,
+    "pronouns": "She/Her",
+    "portraitImage": "/team/portraits/ling.png",
+    "portraitAlt": "Ling posing in a cosplay",
+    "degree": [
+      "2nd yr science (psyc) / science (compsci)"
+    ],
+    "funFacts": [
+      "casual chunithm player",
+      "i love uta"
+    ],
+    "favoriteAnime": [
+      "one piece",
+      "gachiakuta"
+    ],
+    "discordHandle": "linglingsixseven",
+    "id": "ling-events-subcom"
+  },
+  {
     "name": "Janice",
     "role": "Externals Subcom",
     "membership": "other",
@@ -624,29 +647,6 @@
     ],
     "discordHandle": "Chosoyuki's no1 defender (Rina)",
     "id": "rina-events-subcom"
-  },
-  {
-    "name": "Ling (aka Carol)",
-    "role": "Events Subcom",
-    "membership": "other",
-    "portfolio": "Events",
-    "displayOrder": 14,
-    "pronouns": "She/Her",
-    "portraitImage": "/team/portraits/ling.png",
-    "portraitAlt": "Ling posing in a cosplay",
-    "degree": [
-      "2nd yr science (psyc) / science (compsci)"
-    ],
-    "funFacts": [
-      "casual chunithm player",
-      "i love uta"
-    ],
-    "favoriteAnime": [
-      "one piece",
-      "gachiakuta"
-    ],
-    "discordHandle": "linglingsixseven",
-    "id": "ling-events-subcom"
   },
   {
     "name": "Kevin",
