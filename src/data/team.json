@@ -540,29 +540,6 @@
     "id": "rina-events-subcom"
   },
   {
-    "name": "Kevin",
-    "role": "International Student Engagement Director",
-    "membership": "director",
-    "portfolio": "Marketing",
-    "displayOrder": 15,
-    "pronouns": "He/Him",
-    "portraitImage": "/team/portraits/kevin-fang.webp",
-    "portraitAlt": "Kevin Fang in a leather jacket outdoors",
-    "degree": [
-      "2nd Year Aerospace Engineering"
-    ],
-    "funFacts": [
-      "The goated photographer in AUNSW",
-      "I love Formula 1"
-    ],
-    "favoriteAnime": [
-      "Case Closed",
-      "Girls Und Panzer"
-    ],
-    "discordHandle": "xd Mc",
-    "id": "kevin-fang-international-student-engagement-director"
-  },
-  {
     "name": "Felix",
     "role": "International Student Engagement Director",
     "membership": "director",
