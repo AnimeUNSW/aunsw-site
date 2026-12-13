@@ -474,6 +474,36 @@
     "id": "david-events-executive"
   },
   {
+    "name": "Kathy",
+    "role": "Marketing Executive",
+    "membership": "executive",
+    "portfolio": "Marketing",
+    "displayOrder": 9,
+    "pronouns": "She/Her",
+    "portraitImage": "/team/portraits/kathy.png",
+    "portraitAlt": "Kathy taking a mirror selfie",
+    "degree": [
+      "2nd year law/commerce"
+    ],
+    "funFacts": [
+      "I LOVEEEEEEEEEE SHOUJO ANIMANGAS",
+      "will make caleb from lads my entire personality",
+      "currently own 650+ volumes of manga",
+      "chronic MAL user"
+    ],
+    "favoriteAnime": [
+      "nana",
+      "heaven official\u2019s blessing",
+      "blue lock",
+      "jujutsu kaisen",
+      "chainsaw man",
+      "doukyuusei",
+      "requiem of the rose king"
+    ],
+    "discordHandle": "kat_312",
+    "id": "kathy-marketing-subcom"
+  },
+  {
     "name": "Chimo",
     "role": "Creatives Subcom",
     "membership": "other",
@@ -796,36 +826,6 @@
     ],
     "discordHandle": "Chuuya's ankle",
     "id": "chris-events-subcom"
-  },
-  {
-    "name": "Kathy",
-    "role": "Marketing Subcom",
-    "membership": "other",
-    "portfolio": "Marketing",
-    "displayOrder": 19,
-    "pronouns": "She/Her",
-    "portraitImage": "/team/portraits/kathy.png",
-    "portraitAlt": "Kathy taking a mirror selfie",
-    "degree": [
-      "2nd year law/commerce"
-    ],
-    "funFacts": [
-      "I LOVEEEEEEEEEE SHOUJO ANIMANGAS",
-      "will make caleb from lads my entire personality",
-      "currently own 650+ volumes of manga",
-      "chronic MAL user"
-    ],
-    "favoriteAnime": [
-      "nana",
-      "heaven official\u2019s blessing",
-      "blue lock",
-      "jujutsu kaisen",
-      "chainsaw man",
-      "doukyuusei",
-      "requiem of the rose king"
-    ],
-    "discordHandle": "kat_312",
-    "id": "kathy-marketing-subcom"
   },
   {
     "name": "Lynn",
