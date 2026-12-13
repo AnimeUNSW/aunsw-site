@@ -426,6 +426,32 @@
     "id": "natalie-creatives-subcom"
   },
   {
+    "name": "Gigi",
+    "role": "Events Executive",
+    "membership": "executive",
+    "portfolio": "Events",
+    "displayOrder": 8,
+    "pronouns": "She/Her",
+    "portraitImage": "/team/portraits/gigi.jpg",
+    "portraitAlt": "Gigi taking a selfie",
+    "degree": [
+      "1st year Bachelor of Arts, majoring in sociology and gender studies!"
+    ],
+    "funFacts": [
+      "my family owns a restaurant",
+      "I've read over 300 manhwas!!"
+    ],
+    "favoriteAnime": [
+      "Attack on titan",
+      "Chainsaw man",
+      "Gachiakuta",
+      "Violet Evergarden",
+      "Apothecary Diaries"
+    ],
+    "discordHandle": "miya",
+    "id": "gigi-creatives-subcom"
+  },
+  {
     "name": "David",
     "role": "Events Executive",
     "membership": "executive",
@@ -446,32 +472,6 @@
     ],
     "discordHandle": "VIN JIN #1",
     "id": "david-events-executive"
-  },
-  {
-    "name": "Gigi",
-    "role": "Creatives Subcom",
-    "membership": "other",
-    "portfolio": "Creatives",
-    "displayOrder": 9,
-    "pronouns": "She/Her",
-    "portraitImage": "/team/portraits/gigi.jpg",
-    "portraitAlt": "Gigi taking a selfie",
-    "degree": [
-      "1st year Bachelor of Arts, majoring in sociology and gender studies!"
-    ],
-    "funFacts": [
-      "my family owns a restaurant",
-      "I've read over 300 manhwas!!"
-    ],
-    "favoriteAnime": [
-      "Attack on titan",
-      "Chainsaw man",
-      "Gachiakuta",
-      "Violet Evergarden",
-      "Apothecary Diaries"
-    ],
-    "discordHandle": "miya",
-    "id": "gigi-creatives-subcom"
   },
   {
     "name": "Chimo",
