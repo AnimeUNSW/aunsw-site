@@ -376,30 +376,6 @@
     "id": "felix-marketing-subcom"
   },
   {
-    "name": "Jason.Y",
-    "role": "Events Subcom",
-    "membership": "other",
-    "portfolio": "Events",
-    "displayOrder": 17,
-    "pronouns": "He/Him",
-    "portraitImage": "/team/portraits/jason.png",
-    "portraitAlt": "Jason standing on the beach at sunset",
-    "degree": [
-      "Mechanical Engineering"
-    ],
-    "funFacts": [
-      "Likely to have played more anime games than amount of anime series watched"
-    ],
-    "favoriteAnime": [
-      "86",
-      "Girls und panzer",
-      "Jojo's bazaar adventures",
-      "Grand Blue"
-    ],
-    "discordHandle": "Jason",
-    "id": "jason-events-subcom"
-  },
-  {
     "name": "Chris",
     "role": "Events Subcom",
     "membership": "other",
