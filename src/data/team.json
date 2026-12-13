@@ -205,32 +205,6 @@
     "id": "felix-vice-president"
   },
   {
-    "name": "Miranda",
-    "role": "Creatives Director",
-    "membership": "director",
-    "portfolio": "Creatives",
-    "displayOrder": 6,
-    "pronouns": "She/Her",
-    "portraitImage": "/team/portraits/miranda.webp",
-    "portraitAlt": "Miranda seated at a cafe table",
-    "degree": [
-      "4th Year Education (Secondary)/Fine Arts"
-    ],
-    "funFacts": [
-      "I have 800 cats",
-      "Cinamoroll lover",
-      "Best fisher in Stardew"
-    ],
-    "favoriteAnime": [
-      "Heavens Official Blessing",
-      "Akatsuki No Yona",
-      "Little Mushroom!!",
-      "One Piece"
-    ],
-    "discordHandle": "mrandaa",
-    "id": "miranda-creatives-director"
-  },
-  {
     "name": "Lilian",
     "role": "Creatives Subcom",
     "membership": "other",
