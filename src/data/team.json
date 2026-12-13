@@ -376,33 +376,6 @@
     "id": "felix-marketing-subcom"
   },
   {
-    "name": "Ivy",
-    "role": "Media Subcom",
-    "membership": "other",
-    "portfolio": "Marketing",
-    "displayOrder": 22,
-    "pronouns": "They/Them",
-    "portraitImage": "/team/portraits/Ivy.jpg",
-    "portraitAlt": "Ivy's face on a photobooth screen",
-    "degree": [
-      "3rd year Law/Crim"
-    ],
-    "funFacts": [
-      "mister donut",
-      "i like to play ddr",
-      "will cosplay sometimes"
-    ],
-    "favoriteAnime": [
-      "girls' last tour",
-      "kaiba",
-      "monogatari series",
-      "case of hana & alice",
-      "soremachi"
-    ],
-    "discordHandle": "ib",
-    "id": "ivy-marketing-subcom"
-  },
-  {
     "name": "Lisa",
     "role": "Media Subcom",
     "membership": "other",
