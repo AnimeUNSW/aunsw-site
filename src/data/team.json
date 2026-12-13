@@ -97,33 +97,6 @@
     "id": "ewen-events-director"
   },
   {
-    "name": "Janice",
-    "role": "Externals Subcom",
-    "membership": "other",
-    "portfolio": "Externals",
-    "displayOrder": 4,
-    "pronouns": "She/Her",
-    "portraitImage": "/team/portraits/janice.png",
-    "portraitAlt": "Janice holding up a peace sign",
-    "degree": [
-      "2nd Year B med sci"
-    ],
-    "funFacts": [
-      "i recently started learning digital art",
-      "my dog is very very cute :)",
-      "i tried to teach my dog how to do a backflip",
-      "sense of direction is not that great",
-      "have a lot of shows and games which needs catching up on"
-    ],
-    "favoriteAnime": [
-      "Jojo's Bizarre Adventure",
-      "Fate Series",
-      "Frieren :Beyond Journey's End"
-    ],
-    "discordHandle": "pebble",
-    "id": "janice-externals-subcom"
-  },
-  {
     "name": "Callum",
     "role": "Externals Subcom",
     "membership": "other",
