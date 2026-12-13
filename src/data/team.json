@@ -376,33 +376,6 @@
     "id": "felix-marketing-subcom"
   },
   {
-    "name": "Chris",
-    "role": "Events Subcom",
-    "membership": "other",
-    "portfolio": "Events",
-    "displayOrder": 18,
-    "pronouns": "He/Him",
-    "portraitImage": "/team/portraits/chris.png",
-    "portraitAlt": "Chris holding a small minecraft diamond helmet on his thumb",
-    "degree": [
-      "2nd Year City Planning"
-    ],
-    "funFacts": [
-      "I love cooking, my le creuset is my son",
-      "david loves me",
-      "i don't mind a cold beer on occasion",
-      "i beat david, han, vlad and oliver"
-    ],
-    "favoriteAnime": [
-      "Edgerunners",
-      "Neon Genesis Evangelion",
-      "all the Ghiblis",
-      "Currently watching Dungeon Meshi"
-    ],
-    "discordHandle": "Chuuya's ankle",
-    "id": "chris-events-subcom"
-  },
-  {
     "name": "Lynn",
     "role": "Marketing Subcom",
     "membership": "other",
