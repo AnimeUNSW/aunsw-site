@@ -376,38 +376,6 @@
     "id": "felix-marketing-subcom"
   },
   {
-    "name": "Lisa",
-    "role": "Media Subcom",
-    "membership": "other",
-    "portfolio": "Marketing",
-    "displayOrder": 23,
-    "pronouns": "Any",
-    "portraitImage": "/team/portraits/lisa.png",
-    "portraitAlt": "A selfie of Lisa taken from a high angle",
-    "degree": [
-      "Computer Science (3rd year)"
-    ],
-    "funFacts": [
-      "chronically online",
-      "reels",
-      "th17 on coc",
-      "recovering genshin addict"
-    ],
-    "favoriteAnime": [
-      "JJBA",
-      "Saiki",
-      "HxH",
-      "Apothecary Diaries",
-      "Lucky Star",
-      "Vinland Saga",
-      "Nana",
-      "Soul Eater",
-      "Blue Lock"
-    ],
-    "discordHandle": "zhonglislefttoe",
-    "id": "lisa-marketing-subcom"
-  },
-  {
     "name": "Jade",
     "role": "IT Subcom",
     "membership": "other",
