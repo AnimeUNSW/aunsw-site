@@ -485,31 +485,6 @@
     "id": "cathy-creatives-subcom"
   },
   {
-    "name": "Cathy",
-    "role": "Marketing Executive",
-    "membership": "executive",
-    "portfolio": "Marketing",
-    "displayOrder": 13,
-    "pronouns": "She/They",
-    "portraitImage": "/team/portraits/cathy.webp",
-    "portraitAlt": "Cathy standing outdoors near a pavilion and frozen lake",
-    "degree": [
-      "3rd Year Computer Science"
-    ],
-    "funFacts": [
-      "china is goated",
-      "chagee and molly tea >>>>>",
-      "cats are cool"
-    ],
-    "favoriteAnime": [
-      "Chainsaw Man",
-      "Jujutsu Kaisen",
-      "Violet Evergarden"
-    ],
-    "discordHandle": "Maru!",
-    "id": "cathy-marketing-executive"
-  },
-  {
     "name": "Aria",
     "role": "Events Director",
     "membership": "director",
