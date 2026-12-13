@@ -376,35 +376,6 @@
     "id": "felix-marketing-subcom"
   },
   {
-    "name": "Jade",
-    "role": "IT Subcom",
-    "membership": "other",
-    "portfolio": "IT",
-    "displayOrder": 25,
-    "pronouns": "She/Her",
-    "portraitImage": "/team/portraits/jade.jpg",
-    "portraitAlt": "Jade taking a selfie",
-    "degree": [
-      "3rd year Computer Science/Fine Arts"
-    ],
-    "funFacts": [
-      "I like to transcribe music in my free time",
-      "David xu paid me $10 to make a zack lee slander image",
-      "I LOVE raw meat dishes",
-      "I'm pretty good at identifying flags of different countries",
-      "I still play brawl stars"
-    ],
-    "favoriteAnime": [
-      "Serial Experiments Lain",
-      "Girl's Last Tour",
-      "Michiko & Hatchin",
-      "Beastars",
-      "The Cat Returns"
-    ],
-    "discordHandle": "Nephrite",
-    "id": "jade-it-subcom"
-  },
-  {
     "name": "Vlad",
     "role": "IT Subcom",
     "membership": "other",
