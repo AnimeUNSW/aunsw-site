@@ -51,31 +51,6 @@
     "id": "annie-yang-external-relations"
   },
   {
-    "name": "Felix",
-    "role": "Vice President",
-    "membership": "top5",
-    "portfolio": "Top 5",
-    "displayOrder": 1,
-    "pronouns": "He/Him",
-    "portraitImage": "/team/portraits/felix.png",
-    "portraitAlt": "Felix eating noodles",
-    "degree": [
-      "3rd Year Bachelors of Mechanical Engineering / Masters of Biomedical Engineering"
-    ],
-    "funFacts": [
-      "Still trying in uni",
-      "Sport enthusiast",
-      "F2P King",
-      "Photogenic"
-    ],
-    "favoriteAnime": [
-      "Isekai (peak and slop)",
-      "RomComs"
-    ],
-    "discordHandle": "Felix",
-    "id": "felix-vice-president"
-  },
-  {
     "name": "Annabelle",
     "role": "Externals Subcom",
     "membership": "other",
@@ -265,6 +240,31 @@
     ],
     "discordHandle": "callahan",
     "id": "callum-externals-subcom"
+  },
+  {
+    "name": "Felix",
+    "role": "Welfare Officer",
+    "membership": "executive",
+    "portfolio": "Executive",
+    "displayOrder": 6,
+    "pronouns": "He/Him",
+    "portraitImage": "/team/portraits/felix.png",
+    "portraitAlt": "Felix eating noodles",
+    "degree": [
+      "3rd Year Bachelors of Mechanical Engineering / Masters of Biomedical Engineering"
+    ],
+    "funFacts": [
+      "Still trying in uni",
+      "Sport enthusiast",
+      "F2P King",
+      "Photogenic"
+    ],
+    "favoriteAnime": [
+      "Isekai (peak and slop)",
+      "RomComs"
+    ],
+    "discordHandle": "Felix",
+    "id": "felix-vice-president"
   },
   {
     "name": "Miranda",
