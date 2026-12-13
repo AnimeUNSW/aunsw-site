@@ -682,33 +682,6 @@
     "id": "cathy-marketing-executive"
   },
   {
-    "name": "Rina",
-    "role": "Events Subcom",
-    "membership": "other",
-    "portfolio": "Events",
-    "displayOrder": 13,
-    "pronouns": "They/Them",
-    "portraitImage": "/team/portraits/rina.png",
-    "portraitAlt": "Rina holding up a peace sign",
-    "degree": [
-      "1st Year Actuarial Studies"
-    ],
-    "funFacts": [
-      "i love slander/agendaposting",
-      "i do cosplays (mostly closet) and jirai",
-      "i invest in crypto (i'm a true finance bro)",
-      "i love red"
-    ],
-    "favoriteAnime": [
-      "Kagurabachi (manga)",
-      "Lobotomy Kaisen",
-      "The Summer Hikaru Died",
-      "To be Hero X"
-    ],
-    "discordHandle": "Chosoyuki's no1 defender (Rina)",
-    "id": "rina-events-subcom"
-  },
-  {
     "name": "Aria",
     "role": "Events Director",
     "membership": "director",
@@ -735,6 +708,33 @@
     ],
     "discordHandle": "_Kira",
     "id": "aria-events-subcom"
+  },
+  {
+    "name": "Rina",
+    "role": "Events Director",
+    "membership": "director",
+    "portfolio": "Events",
+    "displayOrder": 14,
+    "pronouns": "They/Them",
+    "portraitImage": "/team/portraits/rina.png",
+    "portraitAlt": "Rina holding up a peace sign",
+    "degree": [
+      "1st Year Actuarial Studies"
+    ],
+    "funFacts": [
+      "i love slander/agendaposting",
+      "i do cosplays (mostly closet) and jirai",
+      "i invest in crypto (i'm a true finance bro)",
+      "i love red"
+    ],
+    "favoriteAnime": [
+      "Kagurabachi (manga)",
+      "Lobotomy Kaisen",
+      "The Summer Hikaru Died",
+      "To be Hero X"
+    ],
+    "discordHandle": "Chosoyuki's no1 defender (Rina)",
+    "id": "rina-events-subcom"
   },
   {
     "name": "Kevin",
