@@ -760,6 +760,35 @@
     "id": "kevin-fang-international-student-engagement-director"
   },
   {
+    "name": "Felix",
+    "role": "International Student Engagement Director",
+    "membership": "director",
+    "portfolio": "Marketing",
+    "displayOrder": 15,
+    "pronouns": "He/Him",
+    "portraitImage": "/team/portraits/felixX.jpg",
+    "portraitAlt": "Felix posing dramatically in front of a lake",
+    "degree": [
+      "1st yr Mechanical Engineering"
+    ],
+    "funFacts": [
+      "Lead guitar of my band",
+      "(I have Bocchi\u2019s Guitar)",
+      "ZmjjKK is the best duelist",
+      "Bin\u54e5\u662f\u4e16\u4e00\u4e0a \u9a6c\u5934nb",
+      "DM me if u play IdentityV"
+    ],
+    "favoriteAnime": [
+      "JoJo's Bizarre Adventure",
+      "Girls Band Cry",
+      "It's MyGO!!!!!/Ave Mujica",
+      "Rascal Does Not Dream",
+      "love chunibyo & other delusions"
+    ],
+    "discordHandle": "Flexiiax",
+    "id": "felix-marketing-subcom"
+  },
+  {
     "name": "Ethan",
     "role": "Sponsorships Director",
     "membership": "director",
@@ -976,35 +1005,6 @@
     ],
     "discordHandle": "zhonglislefttoe",
     "id": "lisa-marketing-subcom"
-  },
-  {
-    "name": "Felix",
-    "role": "International Subcom",
-    "membership": "other",
-    "portfolio": "Marketing",
-    "displayOrder": 24,
-    "pronouns": "He/Him",
-    "portraitImage": "/team/portraits/felixX.jpg",
-    "portraitAlt": "Felix posing dramatically in front of a lake",
-    "degree": [
-      "1st yr Mechanical Engineering"
-    ],
-    "funFacts": [
-      "Lead guitar of my band",
-      "(I have Bocchi\u2019s Guitar)",
-      "ZmjjKK is the best duelist",
-      "Bin\u54e5\u662f\u4e16\u4e00\u4e0a \u9a6c\u5934nb",
-      "DM me if u play IdentityV"
-    ],
-    "favoriteAnime": [
-      "JoJo's Bizarre Adventure",
-      "Girls Band Cry",
-      "It's MyGO!!!!!/Ave Mujica",
-      "Rascal Does Not Dream",
-      "love chunibyo & other delusions"
-    ],
-    "discordHandle": "Flexiiax",
-    "id": "felix-marketing-subcom"
   },
   {
     "name": "Jade",
